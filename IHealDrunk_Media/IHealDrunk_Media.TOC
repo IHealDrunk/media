@@ -4,7 +4,7 @@
 ## Notes: Shared media for LibSharedMedia-compatible addons.
 
 ## Author: IHealDrunk
-## Version: 3.8.0
+## Version: 3.8.1
 ## Category: Media
 
 ## OptionalDeps: LibSharedMedia-3.0
